@@ -1,0 +1,7 @@
+mvtec.zip
+*.pt
+*.npz
+checkpoints/
+banks/
+.ipynb_checkpoints/
+__pycache__/
